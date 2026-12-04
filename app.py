@@ -13,7 +13,7 @@ def subtract_numbers(a, b):
 if __name__ == "__main__":
     welcome()
 
-    num1 = 20
+    num1 = 05
     num2 = 10
 
     print("Addition:", add_numbers(num1, num2))
